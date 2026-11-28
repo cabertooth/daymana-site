@@ -1,0 +1,62 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Daymana: Workout &amp; Habits</title>
+<meta name="description" content="Daymana is an iPhone app for logging workouts, planning what you eat and keeping daily habits. Collect your daily mana.">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+/* Monochrome + sun (2026-11-27): black, white and chrome carry the page; yellow is only the sun's disc, the word "mana." and the status dot. */
+@font-face{font-family:"Big Shoulders Display";font-weight:900;font-display:swap;src:url(big-shoulders.ttf) format("truetype")}
+:root{color-scheme:dark;--ink:#0b0b0d;--line:#2e2e33;--text:#f5f5f7;--muted:#9b9ba2;--sun:#f5ae1f;--shine:#f2f4f7;--chrome:#c3ccd6;--steel:#aeb8c4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--text);font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;padding:72px max(20px,env(safe-area-inset-right)) 40px max(20px,env(safe-area-inset-left))}
+main{max-width:560px;margin:0 auto}
+.hero{text-align:center;padding-bottom:48px;border-bottom:1px solid var(--line)}
+.hero svg{width:128px;height:128px;display:block;margin:0 auto 28px}
+h1{margin:0;font:900 76px/.95 "Big Shoulders Display",system-ui,sans-serif;letter-spacing:6px;padding-left:6px;
+  background:linear-gradient(180deg,var(--shine) 0%,var(--chrome) 55%,var(--steel) 100%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sub{color:var(--muted);margin:14px 0 36px;font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase}
+.tag{font-size:26px;font-weight:700;line-height:1.25;margin:0 0 16px;letter-spacing:-.3px}
+.tag em{font-style:normal;color:var(--sun);white-space:nowrap}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px 14px;font-size:13px;color:var(--chrome)}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--sun)}
+p{margin:0 0 16px}.muted{color:var(--muted)}
+.about{margin:40px 0 24px}
+ol{list-style:none;padding:0;margin:0 0 48px;counter-reset:n}
+li{counter-increment:n;display:grid;grid-template-columns:44px 1fr;padding:18px 0;border-bottom:1px solid var(--line)}
+li:first-child{border-top:1px solid var(--line)}
+li::before{content:counter(n,decimal-leading-zero);color:var(--steel);font:900 18px/1.5 "Big Shoulders Display",system-ui,sans-serif;letter-spacing:1px}
+li b{display:block;font-size:17px}li span{color:var(--muted)}
+h2{font-size:12px;font-weight:600;letter-spacing:4px;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+a{color:var(--text);text-decoration:underline;text-decoration-color:var(--steel);text-underline-offset:3px}
+a:hover{text-decoration-color:var(--sun)}
+.mail{font-size:19px;font-weight:600}
+footer{border-top:1px solid var(--line);margin-top:48px;padding-top:18px;color:var(--muted);font-size:13px}
+footer nav{display:flex;gap:20px;margin-bottom:10px;font-size:15px}
+footer a{color:var(--chrome);text-decoration-color:var(--line)}
+@media (max-width:420px){h1{font-size:60px;letter-spacing:4px;padding-left:4px}.hero svg{width:108px;height:108px}.tag{font-size:23px}}
+</style></head><body><main>
+<section class="hero">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="182 182 660 660" aria-hidden="true">
+  
+  <defs><linearGradient id="ray" gradientUnits="userSpaceOnUse" x1="0" y1="182" x2="0" y2="842"><stop offset="0" stop-color="#F2F4F7"/><stop offset="1" stop-color="#AEB8C4"/></linearGradient></defs>
+  <g stroke="url(#ray)" stroke-linecap="round"><line x1="512" y1="276.29" x2="512" y2="205.57" stroke-width="47.14"/><line x1="629.86" y1="307.87" x2="665.21" y2="246.63" stroke-width="47.14"/><line x1="716.13" y1="394.14" x2="777.37" y2="358.79" stroke-width="47.14"/><line x1="747.71" y1="512" x2="818.43" y2="512" stroke-width="47.14"/><line x1="716.13" y1="629.86" x2="777.37" y2="665.21" stroke-width="47.14"/><line x1="629.86" y1="716.13" x2="665.21" y2="777.37" stroke-width="47.14"/><line x1="512" y1="747.71" x2="512" y2="818.43" stroke-width="47.14"/><line x1="394.14" y1="716.13" x2="358.79" y2="777.37" stroke-width="47.14"/><line x1="307.87" y1="629.86" x2="246.63" y2="665.21" stroke-width="47.14"/><line x1="276.29" y1="512" x2="205.57" y2="512" stroke-width="47.14"/><line x1="307.87" y1="394.14" x2="246.63" y2="358.79" stroke-width="47.14"/><line x1="394.14" y1="307.87" x2="358.79" y2="246.63" stroke-width="47.14"/></g><circle cx="512" cy="512" r="153.21" fill="#F5AE1F"/>
+</svg>
+
+<h1>DAYMANA</h1>
+<p class="sub">Workout &amp; Habits</p>
+<p class="tag">Collect your daily <em>mana.</em></p>
+<span class="pill"><i></i>In testing on iPhone</span>
+</section>
+<p class="muted about">Daymana is an iPhone app for logging workouts, planning what you eat and keeping daily habits. It is in testing and not yet on the App Store.</p>
+<ol>
+<li><div><b>Train</b><span>Your program, set logging and a rest timer.</span></div></li>
+<li><div><b>Eat</b><span>Protein-first food plans and a simple counter.</span></div></li>
+<li><div><b>Habits</b><span>Daily non-negotiables and a streak that counts them.</span></div></li>
+</ol>
+<h2>Support</h2>
+<p class="muted">Questions, problems or feedback:</p>
+<p><a class="mail" href="mailto:hello@daymana.com">hello@daymana.com</a></p>
+<footer>
+<nav><a href="terms.html">Terms of Use</a><a href="privacy.html">Privacy Policy</a></nav>
+© 2026 1448235 B.C. Ltd. Daymana is a brand of 1448235 B.C. Ltd.
+</footer>
+</main></body></html>
